@@ -37,7 +37,7 @@ When the session is closed (logged out), nothing runs. The initial check in
 
 ## Requirements
 
-- GNOME Shell 50 (bump `shell-version` in `metadata.json` for other releases).
+- GNOME Shell 50 or 51 (bump `shell-version` in `metadata.json` for other releases).
 - Both layouts configured in Settings > Keyboard > Input Sources. Check with:
 
 ```sh
@@ -81,5 +81,5 @@ journalctl --user -f -o cat /usr/bin/gnome-shell
 gsettings get org.gnome.desktop.input-sources mru-sources
 ```
 
-To iterate without logging out, GNOME 50 can run a nested development session with
+To iterate without logging out, GNOME 50+ can run a nested development session with
 `gnome-shell --devkit`.
